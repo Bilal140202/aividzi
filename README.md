@@ -1,14 +1,7 @@
-﻿<div align="center">
-  <h1>🎥 aividzi</h1>
-  <p><strong>AI Video Intelligence — Coming Soon</strong></p>
-  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
-</div>
+# aividzi - a build plan, not an app
 
----
+There is no code in this repository. It holds a license, a gitignore, this README, and `.ai_build_plan.md`.
 
-## 🌟 Overview
-**aividzi** is an AI-powered video intelligence application currently under development.
+The plan sketches an "AI video intelligence" application. Nothing was built, and the plan does not get far enough to say what the app would actually do with a video.
 
-## 📜 License
-This project is licensed under the MIT License.
+Ignore this repository unless you want the idea.
